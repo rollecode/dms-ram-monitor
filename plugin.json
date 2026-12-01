@@ -3,6 +3,7 @@
   "name": "RAM Monitor",
   "description": "RAM usage as an animated progress bar in the DankBar, with a popout listing per-process memory and a button that sends SIGTERM to a user process",
   "version": "1.6.1",
+  "requires_dms": ">=2.0.0",
   "author": "Rolle Laukkarinen",
   "icon": "memory_alt",
   "type": "widget",
